@@ -1,42 +1,52 @@
-<h1 align="center">Hey, I'm Ganesh Karthik 👋</h1>
+# Hey, I'm Ganesh Karthik 👋
 
-<p align="center">
-  <i>CS undergrad @ IIITDM Jabalpur · Competitive programmer · Full-stack & Android dev</i>
-</p>
+CS undergrad @ IIITDM Jabalpur. I build backends and the apps on top of them, and I do competitive programming.
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ganeshkarthikb"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:ganeshkarthik2007.gk@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white"></a>
-  <img src="https://komarev.com/ghpvc/?username=ganeshkarthik016&style=flat-square&color=58A6FF&label=Profile+views">
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/ganeshkarthikb)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ganeshkarthik2007.gk@gmail.com)
 
----
+## Projects
 
-### ⚡ Stack
+### 📚 [BookHub](https://github.com/ganeshkarthik016/bookHub) · [Live demo](https://book-hub-ashy-six.vercel.app)
 
-<p align="center">
-  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB">
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white">
-  <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white">
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white">
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white">
-  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white">
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white">
-</p>
+A notes-sharing platform for students, with playlists, comments and live notifications.
 
----
+- Built-in **MCP server**: students connect their own AI app to search their notes and get quizzed with page numbers
+- Uploaded PDFs go through a background queue that extracts the text, so what's inside them is searchable
+- Tested and deployed through GitHub Actions
 
-### 📊 Stats
+`Node.js` `Express` `MongoDB` `Redis` `BullMQ` `Socket.IO` `React`
 
-<p align="center">
-  <img height="150" src="https://github-stats-extended-frontend-one.vercel.app/api?username=ganeshkarthik016&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=8b949e&hide=contribs&v=1" alt="GitHub Stats" />
-  <img height="150" src="https://github-stats-extended-frontend-one.vercel.app/api/top-langs/?username=ganeshkarthik016&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=8b949e&langs_count=6&v=1" alt="Top Languages" />
-</p>
+### 🧣 [Blanket Run](https://github.com/ganeshkarthik016/blanket_run) · [Live demo](https://blanket-run-wemvcu.amplify.app/#/)
 
-<p align="center"><i>Code • Learn • Build</i></p>
+Gets donated blankets from collection points to night shelters through local volunteers. Built by a team of four for AWS Winter Hacks 2026.
+
+- Every stock change is a single DynamoDB transaction, so two volunteers can't claim the same blanket
+- Race-tested with 20 simultaneous claims on 30 blankets: 6 win, 14 are turned away, 0 oversold
+
+`AWS Lambda` `DynamoDB` `API Gateway` `Cognito` `Express` `React`
+
+### 🔗 [Meshlink](https://github.com/ganeshkarthik016/meshlink-v1)
+
+Terminal chat and file sharing over a local network, with no central server.
+
+- Finds peers over UDP and forwards messages from peer to peer across the mesh
+- Chat is encrypted with ChaCha20-Poly1305, and downloads are verified with SHA-256
+
+`Python` `TCP/UDP sockets`
+
+### ⏰ [CP Reminder 2.0](https://github.com/ganeshkarthik016/CPReminder2.0)
+
+An Android app that rings 30 minutes before every Codeforces contest, and at 10:30 PM if you haven't submitted anything that day. [Featured on GENZ TECH](https://genztech.blog/p/cp-reminder-iiit-jabalpur-codeforces-streak/).
+
+`Kotlin` `Jetpack Compose` `WorkManager`
+
+## Stack
+
+| | |
+| --- | --- |
+| **Languages** | C++, JavaScript, Python, Kotlin, Java |
+| **Backend** | Node.js, Express, Socket.IO, BullMQ |
+| **Data** | MongoDB, Redis, DynamoDB, MySQL |
+| **Frontend & mobile** | React, Tailwind CSS, Jetpack Compose |
+| **Cloud & tools** | AWS, Docker, GitHub Actions, Git |
